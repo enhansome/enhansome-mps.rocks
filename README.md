@@ -2,7 +2,7 @@
 
 A curated list of awesome MPS extensions/libraries, software and resources.
 
-Inspired by [awesome-python](https://github.com/vinta/awesome-python/) ⭐ 337,687 | 🐛 17 | 🌐 Python | 📅 2026-11-28 and [awesome-rust](https://github.com/rust-unofficial/awesome-rust) ⭐ 60,884 | 🐛 10 | 🌐 Rust | 📅 2026-11-28.
+Inspired by [awesome-python](https://github.com/vinta/awesome-python/) ⭐ 337,925 | 🐛 19 | 🌐 Python | 📅 2026-11-28 and [awesome-rust](https://github.com/rust-unofficial/awesome-rust) ⭐ 60,914 | 🐛 8 | 🌐 Rust | 📅 2026-11-29.
 
 ## What are you looking for?
 
@@ -38,13 +38,13 @@ To get stated we suggest to look at the tutorials in the following order:
 
 Plugins that improve MPS.
 
-* [MPS Extensions](https://github.com/JetBrains/MPS-extensions) ⭐ 91 | 🐛 187 | 🌐 JetBrains MPS | 📅 2026-11-28 - Various extensions to simplify language development.
+* [MPS Extensions](https://github.com/JetBrains/MPS-extensions) ⭐ 91 | 🐛 187 | 🌐 JetBrains MPS | 📅 2026-11-29 - Various extensions to simplify language development.
 * [ingrid](https://github.com/premun/ingrid) ⭐ 24 | 🐛 2 | 🌐 Java | 📅 2019-08-15 - Ingrid is a plugin for JetBrains MPS allowing import of ANTLRv4 grammars and create an MPS language out of it.
 * [mps-code-reviewer](https://github.com/Workday/mps-code-reviewer) ⭐ 16 | 🐛 7 | 📅 2023-04-08 - Code Review for JetBrains MPS providing integration with Bitbucket
 * [MPS gradle plugin](https://github.com/mbeddr/mps-gradle-plugin) ⭐ 16 | 🐛 28 | 🌐 Kotlin | 📅 2026-11-02 - A Gradle plugin to build & test langauges and to support various tasks related to custom RCP packaging.
 * [Editor2PDF](https://github.com/CampagneLaboratory/Editor2PDF) ⭐ 10 | 🐛 2 | 🌐 Java | 📅 2018-05-24 - Serialises editor into PDF files
 * [Durchblick](https://github.com/coolya/Durchblick) ⭐ 9 | 🐛 6 | 🌐 JetBrains MPS | 📅 2024-08-06 - Simplified editors to increase readability of generators.
-* [MPS-QA](https://github.com/mbeddr/mps-qa) ⭐ 9 | 🐛 10 | 🌐 JetBrains MPS | 📅 2026-11-09 - This repository contains quality assurance tooling for Jetbrains' MPS.
+* [MPS-QA](https://github.com/mbeddr/mps-qa) ⭐ 9 | 🐛 11 | 🌐 JetBrains MPS | 📅 2026-11-29 - This repository contains quality assurance tooling for Jetbrains' MPS.
 * [skadi gist](https://github.com/skadi-cloud/gist) ⭐ 6 | 🐛 26 | 🌐 Kotlin | 📅 2026-03-09 - Share MPS code snippets via the browser.
 * [Stubs Generator](https://github.com/wirthma/StubsGenerator) ⭐ 2 | 🐛 0 | 🌐 JetBrains MPS | 📅 2023-04-05 - Stubs Generator is a plugin to Jetbrains MPS which allows easy creation of generators of library stubs for custom MPS languages.
 * [digitalember.extensions](https://github.com/digital-ember/digitalember.extensions) ⭐ 1 | 🐛 0 | 📅 2018-03-31 - MPS baseLanguage editor extensions for better readability.
@@ -90,7 +90,7 @@ Individual languages.
 * [FormatsDSL](https://github.com/ftomassetti/FormatsDSL) ⭐ 10 | 🐛 17 | 📅 2023-09-29 - A DSL to describe formats and generate loaders.
 * [Physics](https://github.com/vaclav/Physics) ⭐ 5 | 🐛 5 | 🌐 JetBrains MPS | 📅 2024-03-22 - A physical simulation description language built with MPS.
 * [D-Flat](https://github.com/DSLFoundry/mps-dflat) ⭐ 4 | 🐛 1 | 🌐 JetBrains MPS | 📅 2026-10-07 - C# language implementation prototype for JetBrains MPS.
-* [mbeddr.cpp](https://github.com/DSLFoundry/mbeddr.cpp) ⭐ 4 | 🐛 15 | 🌐 JetBrains MPS | 📅 2026-10-20 - C++ language implementation prototype for JetBrains MPS, built as an extension on mbeddr.core (C language).
+* [mbeddr.cpp](https://github.com/DSLFoundry/mbeddr.cpp) ⭐ 4 | 🐛 16 | 🌐 JetBrains MPS | 📅 2026-10-20 - C++ language implementation prototype for JetBrains MPS, built as an extension on mbeddr.core (C language).
 * [PlantUML](https://github.com/vjramirez/PlantUML) ⭐ 2 | 🐛 0 | 🌐 Java | 📅 2017-06-22 - Language for PlantUML models, also useful to generate PlantUML diagrams from custom DSL.
 
 ### Other projects
@@ -185,4 +185,4 @@ Your contributions are always welcome! Please take a look at the [contribution g
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
