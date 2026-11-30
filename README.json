@@ -17,7 +17,7 @@
                 "id": 109820403,
                 "language": "JetBrains MPS",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T10:37:32Z",
+                "last_commit": "2026-11-30T21:07:28Z",
                 "open_issues": 187,
                 "owner": "JetBrains",
                 "repo": "MPS-extensions",
@@ -270,7 +270,7 @@
                 "id": 3208991,
                 "language": "JetBrains MPS",
                 "license": "EPL-2.0",
-                "last_commit": "2026-11-27T14:26:41Z",
+                "last_commit": "2026-11-30T17:09:37Z",
                 "open_issues": 10,
                 "owner": "mbeddr",
                 "repo": "mbeddr.core",
@@ -349,8 +349,8 @@
                 "id": 68794659,
                 "language": "JetBrains MPS",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T14:10:24Z",
-                "open_issues": 132,
+                "last_commit": "2026-11-30T21:12:23Z",
+                "open_issues": 130,
                 "owner": "IETS3",
                 "repo": "iets3.opensource",
                 "stars": 55,
@@ -713,7 +713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:10:26.986Z",
+    "last_updated": "2026-11-30T21:40:25.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome MPS extensions/libraries, software and resources.",
